@@ -7,6 +7,6 @@ Esse é o lugar para conhecer um pouco mais sobre nossas ferramentas e impulsion
 
 Selecione em qual módulo deseja embarcar:
 
-* Git e GitHub;
-* HTML;
-* CSS;
+* [Git e GitHub;]
+* [HTML;]
+* [CSS;]

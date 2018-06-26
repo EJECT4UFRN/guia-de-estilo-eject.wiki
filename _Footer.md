@@ -1,0 +1,1 @@
+![Logo - EJECT](http://static.ejectufrn.com.br/eject/blog/img/iconeject.png)

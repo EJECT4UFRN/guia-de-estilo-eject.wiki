@@ -1,1 +1,1 @@
-![Logo - EJECT](http://static.ejectufrn.com.br/eject/blog/img/iconeject.png)
+Feito com foco e compromisso pela EJECT | 2018.

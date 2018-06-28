@@ -1,4 +1,0 @@
-HOME
- - HTML
- - CSS
- - Git

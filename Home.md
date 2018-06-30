@@ -7,6 +7,7 @@ Esse é o lugar para conhecer um pouco mais sobre nossas ferramentas e impulsion
 
 Selecione em qual módulo deseja embarcar:
 
-* Git e GitHub;
-* HTML;
-* CSS;
+* [Regras Gerais](https://github.com/larisse13/guia-de-estilo-eject/wiki/1.-Regras-Gerais);
+* [HTML](https://github.com/larisse13/guia-de-estilo-eject/wiki/2.-HTML);
+* [CSS](https://github.com/larisse13/guia-de-estilo-eject/wiki/3.-CSS);
+* [Git](https://github.com/larisse13/guia-de-estilo-eject/wiki/4.-Git);
